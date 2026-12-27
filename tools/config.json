@@ -1,0 +1,33 @@
+{
+ "n": 4941,
+ "name": "Glass & Crystal Organizer",
+ "function": "glass & crystal organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffadad",
+ "layout": "blueprint",
+ "port": 49410,
+ "defaults": [
+  32.0,
+  8.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  24.0,
+  2.67,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (glass pieces)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 18 h32 l-4 30 a12 12 0 0 1-24 0 Z M60 60 v28 M42 100 h36 M60 88 v12\" fill=\"none\" stroke=\"#ffadad\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M50 30 l6 10\" stroke=\"#ffadad\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
